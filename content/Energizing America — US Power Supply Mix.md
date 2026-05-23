@@ -28,14 +28,14 @@ Nuclear is GQG's highest-conviction power supply thesis as of September 2024:
 - **Southern Company (NYSE: SO)** — nuclear + gas; favorable regulatory environment
 
 **Behind-the-meter deals** are the emerging model:
-- **Talen Energy / AWS deal:** Talen's Pennsylvania nuclear plant provides ~1,000MW to an adjacent AWS data center. AWS pays **$$75–80/MWh** (10-year rate) — a **70% premium** to the $$45/MWh market rate. This structure bypasses grid transmission bottlenecks entirely.
+- **Talen Energy / AWS deal:** Talen's Pennsylvania nuclear plant provides ~1,000MW to an adjacent AWS data center. AWS pays **\$75–80/MWh** (10-year rate) — a **70% premium** to the \$45/MWh market rate. This structure bypasses grid transmission bottlenecks entirely.
 
 ### 2. Natural Gas
 
 Natural gas currently supplies **~43% of US electricity** (fossil fuels overall: ~60%). Key dynamics:
 
 - Gas demand from data centers expected to drive **3.3 billion cubic feet per day of new demand by 2030**
-- ~**$$50B in new generation capacity** needed to meet growing demand
+- ~**\$50B in new generation capacity** needed to meet growing demand
 - Volatility profile: lower average demand, but **potentially much higher on peak days** when intermittent renewables underperform — the grid's insurance policy
 - The US natural gas pipeline network: **~3 million miles**, delivering ~29.2 trillion cubic feet in 2022
 - Gas utility operators saw demand tailwinds with volumes up **~40% per day from 2000 to 2022**
@@ -66,7 +66,7 @@ This framework explains GQG's preference for companies like Vistra, Constellatio
 
 ## ⚠️ Tensions and Evolution
 
-**Forward-looking contradiction:** By January 2026 (*Against the Grain*), GQG had become cautious on AI-predicated utilities — explicitly avoiding utilities whose investment thesis was premised on AI CapEx continuing at pace. Part V of Dotcom on Steroids (Apr 2026) confirms this caution: capacity auction prices skyrocketed (PJM: $$30/MW-day → $$329/MW-day), but this may deter new investment rather than sustain high earnings. See [[Data Center Social License Risk]] and [[Defensive Sectors — 2026 Opportunity]].
+**Forward-looking contradiction:** By January 2026 (*Against the Grain*), GQG had become cautious on AI-predicated utilities — explicitly avoiding utilities whose investment thesis was premised on AI CapEx continuing at pace. Part V of Dotcom on Steroids (Apr 2026) confirms this caution: capacity auction prices skyrocketed (PJM: \$30/MW-day → \$329/MW-day), but this may deter new investment rather than sustain high earnings. See [[Data Center Social License Risk]] and [[Defensive Sectors — 2026 Opportunity]].
 
 The shift is consistent: the same AI scepticism that drove GQG's tech exit also caused them to reassess utilities whose thesis depended on AI-driven demand continuity. This is flagged directly in [[US Power Demand Surge]].
 

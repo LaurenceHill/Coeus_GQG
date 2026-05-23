@@ -19,7 +19,7 @@ Four-digit annual inflation was routine in the early 1990s. President Cardoso's 
 
 ### Period 2: 2000s — The Lula Boom
 
-Lula da Silva (elected 2002) surprised markets by continuing Cardoso's orthodox economic policies despite his socialist background. His famous principle: *"I'm not ashamed to change my mind. I prefer to be a walking metamorphosis and change whenever the facts change."* Combined with a commodity supercycle, Brazil became one of the world's best-performing stock markets. Brazil's foreign reserves grew ~10x to $$300 billion. Over 20 million Brazilians lifted out of poverty.
+Lula da Silva (elected 2002) surprised markets by continuing Cardoso's orthodox economic policies despite his socialist background. His famous principle: *"I'm not ashamed to change my mind. I prefer to be a walking metamorphosis and change whenever the facts change."* Combined with a commodity supercycle, Brazil became one of the world's best-performing stock markets. Brazil's foreign reserves grew ~10x to \$300 billion. Over 20 million Brazilians lifted out of poverty.
 
 ### Period 3: 2010s — Car Wash Scandal and Recovery
 
@@ -35,11 +35,11 @@ GQG argues this reform programme was among the most ambitious in all emerging ma
 
 **SOE Reform**
 - 2016 law protecting SOE minority shareholders from political interference
-- Petrobras: near-bankrupt under Dilma → hired professional executives, cleaned balance sheet, divested non-core assets → made as much money as Chevron (3x the market cap) by 2023; paid ~$$60B in dividends since 2021 on a $$100B market cap
+- Petrobras: near-bankrupt under Dilma → hired professional executives, cleaned balance sheet, divested non-core assets → made as much money as Chevron (3x the market cap) by 2023; paid ~\$60B in dividends since 2021 on a \$100B market cap
 - Privatised Eletrobras (largest power utility in Latin America) and dozens of other SOEs
 
 **Fiscal Reform**
-- 2019 landmark pension reform: minimum retirement age introduced, worker contributions increased — expected to save ~$$200B. Brazil's pension had been ~45% of the federal budget.
+- 2019 landmark pension reform: minimum retirement age introduced, worker contributions increased — expected to save ~\$200B. Brazil's pension had been ~45% of the federal budget.
 
 **Monetary Independence**
 - Central bank gained formal independence from the executive in 2021

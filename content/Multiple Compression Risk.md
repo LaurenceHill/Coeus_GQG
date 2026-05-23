@@ -48,7 +48,7 @@ The market was treating the cyclical hangover as temporary. GQG saw structural d
 
 In *A Change of Pace* (Apr 2024), GQG outlined the [[Peak Earnings Peak Multiples Peak Expectations]] framework — where multiple compression is most severe when all three peaks coincide. The same pattern that played out in tech in 2022 was later argued to be re-emerging in AI stocks by 2025 (*Against the Grain*).
 
-SpaceX example (Jan 2026): $$800B valuation against $$15B revenue while "likely barely profitable" — cited as a textbook case of multiple divorced from fundamental math.
+SpaceX example (Jan 2026): \$800B valuation against \$15B revenue while "likely barely profitable" — cited as a textbook case of multiple divorced from fundamental math.
 
 ---
 

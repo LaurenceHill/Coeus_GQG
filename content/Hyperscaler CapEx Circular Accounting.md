@@ -14,21 +14,21 @@ GQG's December 2025 paper quantified precisely how hyperscaler AI capital expend
 ## The Accounting Mechanics
 
 **The cascade:**
-When Company A (hyperscaler) spends $$100 on CapEx:
+When Company A (hyperscaler) spends \$100 on CapEx:
 - A records only incremental depreciation on its income statement (small, spread over 5-6 years under current assumptions)
-- Company B (Tier-1 supplier: NVIDIA, Broadcom, Arista) records $$100 as **immediate revenue**, earning ~40% operating margins → **~$$40 in operating income**
-- Company B's own CapEx from that revenue flows to Company C (Tier-2: power supply, cooling, data centre construction) → **~$$25 in further operating income** (at ~25% margins, on 50% revenue flow-through)
+- Company B (Tier-1 supplier: NVIDIA, Broadcom, Arista) records \$100 as **immediate revenue**, earning ~40% operating margins → **~\$40 in operating income**
+- Company B's own CapEx from that revenue flows to Company C (Tier-2: power supply, cooling, data centre construction) → **~\$25 in further operating income** (at ~25% margins, on 50% revenue flow-through)
 
 **GQG's 2025 estimate:**
 | Category | Amount |
 |---|---|
-| Hyperscaler CapEx (est. 2025) | $$395B |
-| AI start-up investment (est. 2025) | $$145B |
-| Total AI-related spend driving demand | $$540B |
-| Tier-1 operating income contribution | ~$$151B |
-| Tier-2 operating income contribution | ~$$47B |
-| **Total operating income distortion** | **~$$198B** |
-| S&P 500 operating income growth (est. 2025) | ~$$586B |
+| Hyperscaler CapEx (est. 2025) | \$395B |
+| AI start-up investment (est. 2025) | \$145B |
+| Total AI-related spend driving demand | \$540B |
+| Tier-1 operating income contribution | ~\$151B |
+| Tier-2 operating income contribution | ~\$47B |
+| **Total operating income distortion** | **~\$198B** |
+| S&P 500 operating income growth (est. 2025) | ~\$586B |
 | **GQG's estimated AI CapEx contribution** | **~34%** |
 
 One third of all S&P 500 earnings growth in 2025 was, in GQG's estimate, an artefact of circular AI spending — not organic business growth.
@@ -64,7 +64,7 @@ With 15% of the index now exposed to this cyclicality, an S&P 500 earnings corre
 
 ## The VC Amplifier
 
-Venture capital's $$145B in AI start-up investment (2025 estimate) acts as a second-order demand driver — VC-funded start-ups buying GPU compute generate revenue for the same Tier-1 suppliers (NVIDIA, etc.) that hyperscalers fund. When VC sentiment turns (or when AI start-ups burn through their capital without finding sustainable revenue), this demand collapses simultaneously with hyperscaler CapEx deceleration.
+Venture capital's \$145B in AI start-up investment (2025 estimate) acts as a second-order demand driver — VC-funded start-ups buying GPU compute generate revenue for the same Tier-1 suppliers (NVIDIA, etc.) that hyperscalers fund. When VC sentiment turns (or when AI start-ups burn through their capital without finding sustainable revenue), this demand collapses simultaneously with hyperscaler CapEx deceleration.
 
 **Oracle warning sign (Apr 2026):** Oracle's credit default swap spread surpassed its GFC peak — the market beginning to price credit risk into the "poster child for the insatiable debt-fuelled growth binge." See [[Dire Straits — Energy Shock and Geopolitical Risk 2026]].
 

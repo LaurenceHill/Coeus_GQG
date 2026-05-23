@@ -13,11 +13,11 @@ GQG's November 2025 deep-dive concluded that OpenAI — while genuinely innovati
 
 ## The Numbers
 
-**Revenue:** ~$$20B annualised run-rate (as of Nov 2025)
+**Revenue:** ~\$20B annualised run-rate (as of Nov 2025)
 
 **Valuation:** Hundreds of billions — GQG compares unfavourably to Amazon and Google at equivalent valuations:
-- Amazon at $$500B valuation: revenues ~10x larger than OpenAI's current $$20B
-- Google at $$500B valuation: revenues ~4x larger
+- Amazon at \$500B valuation: revenues ~10x larger than OpenAI's current \$20B
+- Google at \$500B valuation: revenues ~4x larger
 
 **Free Cash Flow:** Large and widening negative outflows. 2025 FCF projections show accelerating cash burn as cloud computing and data centre costs surge. Capital infusions from Microsoft (and others) have been "record-breaking."
 

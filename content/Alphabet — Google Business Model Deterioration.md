@@ -30,13 +30,13 @@ This creates a double-edged sword: AI cannibalises the revenue stream while simu
 | Metric | Detail |
 |---|---|
 | Google Cloud CapEx-to-sales ratio | Rose from ~60% in Q1 2023 to **>100% in Q4 2025** — capital spending now exceeds the revenue it generates |
-| Uncommenced lease obligations | Jumped from $$7.3B (2024) to **>$$50B** (end-2025) — binding future commitments to data centres; from ~0 a few years ago |
+| Uncommenced lease obligations | Jumped from \$7.3B (2024) to **>\$50B** (end-2025) — binding future commitments to data centres; from ~0 a few years ago |
 | GPU depreciation schedule | Alphabet uses **6-year** schedules; GQG's estimate for real economic life: **2–3 years** — same finding as [[Hyperscaler CapEx Circular Accounting]] |
 | Reported Google Cloud margins (Q4 2025) | 30.1% on 6-year schedule; **near break-even on a realistic 3-year schedule** |
 
 **New off-balance-sheet liabilities:** Alphabet is quietly backstopping other companies' balance sheets — credit backstops for data centre structures, financial guarantees for energy infrastructure partners. A company that once operated as a capital-light advertising broker is now involved in construction financing. These contingent liabilities require a "high degree of judgment" in accounting.
 
-**Share-based compensation (SBC):** Since 2017, the real economic cost of SBC-related dilution exceeded $$140B; total cost to offset SBC dilution and pay related taxes: **>$$200B since 2017**. Most adjusted EPS and FCF calculations exclude this entirely. The stock trades at **133x expected next-year FCF** despite FCF being stagnant since 2021 (vs. ~20x pre-COVID).
+**Share-based compensation (SBC):** Since 2017, the real economic cost of SBC-related dilution exceeded \$140B; total cost to offset SBC dilution and pay related taxes: **>\$200B since 2017**. Most adjusted EPS and FCF calculations exclude this entirely. The stock trades at **133x expected next-year FCF** despite FCF being stagnant since 2021 (vs. ~20x pre-COVID).
 
 ---
 
@@ -45,7 +45,7 @@ This creates a double-edged sword: AI cannibalises the revenue stream while simu
 Google presented itself as a secular growth business. The 2022 downturn proved otherwise:
 
 - 2022: Alphabet revenue growth fell to 6.7% YoY; net income fell **21%**; the stock plummeted **~40%**
-- Management had gone on a spending spree entering the downturn (March 2021: Sundar Pichai pledged $$7B in offices/data centres and 10,000 jobs)
+- Management had gone on a spending spree entering the downturn (March 2021: Sundar Pichai pledged \$7B in offices/data centres and 10,000 jobs)
 - CFO Ruth Porat described "broad-based advertiser strength" in February 2022 — months before the collapse
 - Post-mortem (May 2024): "A couple of years ago we accelerated investments..."
 

@@ -44,9 +44,9 @@ Under Xi Jinping, tools have multiplied and actions have accelerated:
 
 **High-profile crackdowns:**
 - **Wanda Group:** Hotels and entertainment assets sold in a fire sale after new regulations; founder Wang Jianlin forced to deleverage
-- **Anbang Insurance:** Dismantled after $$2B Waldorf Astoria purchase; chairman Wu Xiaohui sentenced to 18 years for fraud and embezzlement; company absorbed by SOEs
+- **Anbang Insurance:** Dismantled after \$2B Waldorf Astoria purchase; chairman Wu Xiaohui sentenced to 18 years for fraud and embezzlement; company absorbed by SOEs
 - **Internet platforms (Alibaba/Ant Group, Didi):** The sector that "nearly escaped" regulation — once the government decided platforms were "too important," they were brought in line overnight
-- **After-school tutoring:** A $$120B industry was "nearly crushed overnight" when for-profit tutoring of core subjects was banned
+- **After-school tutoring:** A \$120B industry was "nearly crushed overnight" when for-profit tutoring of core subjects was banned
 
 ---
 
@@ -62,7 +62,7 @@ GQG's response: verbal assurances are structurally insufficient when the **legal
 
 ## ⚠️ Connection to Broader China Thesis
 
-This paper (Apr 2023) provides the **institutional foundation** for GQG's persistent China scepticism. [[China Equity Market Skepticism]] (Mar 2025) documents the market returns ($$1 invested in MSCI China in 1993 = $$0.80 today); this paper explains the structural mechanism behind those returns — not merely cyclical bad luck, but systematic CCP extraction of private sector value.
+This paper (Apr 2023) provides the **institutional foundation** for GQG's persistent China scepticism. [[China Equity Market Skepticism]] (Mar 2025) documents the market returns (\$1 invested in MSCI China in 1993 = \$0.80 today); this paper explains the structural mechanism behind those returns — not merely cyclical bad luck, but systematic CCP extraction of private sector value.
 
 The [[SOE Reform and Corporate Governance]] page documents the SOE side of the same dynamic; this page documents the private sector side.
 

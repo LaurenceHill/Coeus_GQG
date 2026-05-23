@@ -71,10 +71,10 @@ GQG reviewed every S&P 500 company that traded at ≥10x trailing-12-month reven
 
 - Chinese AI companies: exploded from 1,454 (2020) to **5,000+** (Sep 2025) — roughly **one new AI company every 11 hours**
 - MIT study: **95% of enterprise AI projects have produced no meaningful results**
-- OpenAI targets $$1T in infrastructure spend and $$200B in revenue by 2030 — GQG compares this to the Bank of America analyst who forecast $$50T in B2B e-commerce by the early 2000s (US nominal GDP in 2025 is just below $$30T)
+- OpenAI targets \$1T in infrastructure spend and \$200B in revenue by 2030 — GQG compares this to the Bank of America analyst who forecast \$50T in B2B e-commerce by the early 2000s (US nominal GDP in 2025 is just below \$30T)
 - GPU rental prices (B200) already declining — Silicon Data rental indices showing real price compression before demand has peaked
 - Vendor financing recycling: Nvidia participated in 52 VC deals in 2024 + 50 more in 2025 — direct investments equivalent to **two-thirds of annual revenue** (vs. Lucent's vendor financing at 24% of 1999–2000 revenues before it collapsed)
-- OpenAI/Oracle $$300B deal: for computers that don't exist, funded by money OpenAI doesn't have
+- OpenAI/Oracle \$300B deal: for computers that don't exist, funded by money OpenAI doesn't have
 
 **The canal analogy** (from Edward Chancellor's *Devil Take the Hindmost*): Early canals returned 50% on capital → decades of oversupply → returns fell to 5%; one in five canals couldn't pay a dividend. But canals were **profitable from day one** — unlike today's AI infrastructure projects.
 
