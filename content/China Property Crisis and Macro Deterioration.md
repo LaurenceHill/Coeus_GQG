@@ -43,7 +43,7 @@ Key indicators all missing expectations simultaneously:
 ## The Stock Market vs. Reality Disconnect
 
 China and Hong Kong stock markets rallied sharply since late June 2025. GQG's explanation for the divergence:
-1. **Domestic institutional money** (record margin trading — outstanding balance of stocks on margin surpassing **\$320 billion**) fuelling price appreciation
+1. **Domestic institutional money** (record margin trading — outstanding balance of stocks on margin surpassing **&#36;320 billion**) fuelling price appreciation
 2. **Banks not fully recognising non-performing loans** — official earnings data may significantly overstate the true corporate picture
 3. **Foreign investors overlooking the data**, captured instead by the narrative of government stimulus and AI momentum
 
@@ -59,7 +59,7 @@ GQG used Alibaba as a concrete example of the macro-corporate disconnect. Despit
 - Adjusted non-GAAP net income fell significantly
 - Free cash flow: outflow of CNY18.8B vs. inflow of CNY17B a year prior (a CNY~36B swing)
 - AI capex surged 220% YoY to CNY39B in one quarter alone
-- \$53B AI investment plan over 3 years — while China's entire AI application annual recurring revenue is only ~\$1.5B (Goldman Sachs, Aug 2025)
+- &#36;53B AI investment plan over 3 years — while China's entire AI application annual recurring revenue is only ~&#36;1.5B (Goldman Sachs, Aug 2025)
 
 See: [[Alibaba — AI Hype vs Fundamentals]]
 

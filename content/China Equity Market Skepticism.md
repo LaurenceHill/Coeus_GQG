@@ -14,7 +14,7 @@ GQG's March 2025 paper made a comprehensive case for why China equities remain u
 
 ## The Core Empirical Problem
 
-> *"\$1 invested in MSCI China at the beginning of 1993 would be worth (excluding dividends) roughly \$0.80 today, in nominal terms."*
+> *"&#36;1 invested in MSCI China at the beginning of 1993 would be worth (excluding dividends) roughly &#36;0.80 today, in nominal terms."*
 
 Over every starting year from 1993 through ~2021, buying MSCI China and holding produced negative excess returns vs. MSCI ACWI, with a **median outcome of approximately -600 bps per annum**. Only three vintages yielded positive excess returns — and even those didn't exceed +20-40 bps per year before adjusting for risk.
 

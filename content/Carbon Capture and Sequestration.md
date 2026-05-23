@@ -37,7 +37,7 @@ Injects CO₂ into oil reservoirs to extract remaining oil; the CO₂ is partial
 
 ### Direct Air Capture (DAC)
 Removes CO₂ directly from atmosphere using chemical sorbents or solvents. More energy-intensive and expensive than point-source capture (atmospheric CO₂ is less concentrated than industrial flue gas), but necessary for absolute emissions reduction.
-- Occidental: ~\$1.4B total DAC plant cost; contributed \$275M for first plant; ambition of 100 DAC plants by 2035
+- Occidental: ~&#36;1.4B total DAC plant cost; contributed &#36;275M for first plant; ambition of 100 DAC plants by 2035
 - Occidental's Low Carbon Ventures unit expected to eventually exceed OxyChem sales (~19% of 2022 revenue)
 
 ### Sequestration Hubs
@@ -55,14 +55,14 @@ IPCC AR6: Net zero by 2050 requires ~10 gigatons (GT) of CO₂ captured per year
 ## Policy Tailwinds
 
 ### US: 45Q Tax Credit (Pre-IRA)
-- \$35/ton for CO₂ used in EOR
-- \$50/ton for permanent CO₂ sequestration (up to 2026)
-- CCUS Tax Credit Amendments Act proposed increases to \$75/t (EOR) and \$120/t (sequestration)
-- Infrastructure Investment and Jobs Act: \$3.5B for Regional Direct Air Capture Hubs program
+- &#36;35/ton for CO₂ used in EOR
+- &#36;50/ton for permanent CO₂ sequestration (up to 2026)
+- CCUS Tax Credit Amendments Act proposed increases to &#36;75/t (EOR) and &#36;120/t (sequestration)
+- Infrastructure Investment and Jobs Act: &#36;3.5B for Regional Direct Air Capture Hubs program
 
 ### US: Inflation Reduction Act (IRA) — Game Changer
-- 45Q credits increased to **\$85/MT** for industrial CCUS
-- **\$180/MT** for DAC (non-EOR)
+- 45Q credits increased to **&#36;85/MT** for industrial CCUS
+- **&#36;180/MT** for DAC (non-EOR)
 - First 5 years of credits paid **upfront** — dramatically improves project economics and financibility
 - GQG: "Following the IRA, the investment case is stronger than ever"
 
@@ -87,7 +87,7 @@ IPCC AR6: Net zero by 2050 requires ~10 gigatons (GT) of CO₂ captured per year
 GQG framed CCS as transforming from a "moral quandary" to a genuine business model offering:
 - Revenue from low-carbon fuels and chemicals
 - CO₂-based feedstocks
-- Sequestration credits (government-backed at \$85-180/MT post-IRA)
+- Sequestration credits (government-backed at &#36;85-180/MT post-IRA)
 - Hedge against stranded asset risk for fossil fuel producers
 
 ---
@@ -97,9 +97,9 @@ GQG framed CCS as transforming from a "moral quandary" to a genuine business mod
 This paper was written in June 2023 under Biden-era policy assumptions. The Inflation Reduction Act's 45Q tax credits — described as making "the investment case stronger than ever" — now face material policy risk under the Trump administration (returned to office January 2025), which has signalled hostility to IRA climate provisions.
 
 Specific stale assumptions to verify:
-- \$85/MT CCUS credit and \$180/MT DAC credit may be reduced or repealed
+- &#36;85/MT CCUS credit and &#36;180/MT DAC credit may be reduced or repealed
 - The "upfront payment for first 5 years" provision may not survive
-- The \$3.5B Regional DAC Hubs programme funding may be redirected or cancelled
+- The &#36;3.5B Regional DAC Hubs programme funding may be redirected or cancelled
 
 The *structural* IOC advantage (Permian Basin legacy infrastructure, EOR expertise, hub scale) remains valid regardless of policy. But the financial case for new project development was materially dependent on IRA economics. CCS project economics should be stress-tested at lower credit values.
 

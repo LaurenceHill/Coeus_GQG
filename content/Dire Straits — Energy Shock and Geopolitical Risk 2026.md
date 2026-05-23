@@ -48,7 +48,7 @@ GQG drew a sharp capital cycle contrast:
 - **Energy**: Years of underinvestment (post-2014 oil crash, ESG pressure, net-zero mandates) → structurally higher returns on invested capital when supply is needed
 - **Technology/AI**: Years of massive overinvestment → the opposite
 
-> *"Many market participants may be mistaking the real world for the metaverse, where things can be built or demolished without any real consequences. Ironically, the metaverse is basically a failed \$80B project... Imagine the positive impact \$80B could have if it were invested in something physically useful!"*
+> *"Many market participants may be mistaking the real world for the metaverse, where things can be built or demolished without any real consequences. Ironically, the metaverse is basically a failed &#36;80B project... Imagine the positive impact &#36;80B could have if it were invested in something physically useful!"*
 
 ---
 
@@ -62,7 +62,7 @@ The energy shock arrived simultaneously with independent deterioration in AI/tec
 
 **Earnings revision concentration:** ~80% of S&P 500 earnings revisions in 2026/27 estimates driven by a handful of AI companies. GQG: this mirrors the last innings of the 2007 banking bubble where positive bank earnings revisions continued until very late.
 
-**Memory market rollover:** DDR5 module prices falling sharply (32GB 6400MHz DDR5: from \$490 to \$379, ~30% decline). Google's compression algorithm announcement (reducing LLM key-value cache memory by "at least 6x") created immediate demand destruction. Large AI company reportedly placed "non-binding" orders with both SK Hynix and Samsung simultaneously — a hedging behaviour consistent with demand uncertainty.
+**Memory market rollover:** DDR5 module prices falling sharply (32GB 6400MHz DDR5: from &#36;490 to &#36;379, ~30% decline). Google's compression algorithm announcement (reducing LLM key-value cache memory by "at least 6x") created immediate demand destruction. Large AI company reportedly placed "non-binding" orders with both SK Hynix and Samsung simultaneously — a hedging behaviour consistent with demand uncertainty.
 
 **Private credit cracking:** Blackstone's flagship credit fund posted its first monthly loss since 2022 — AI start-ups unable to self-fund beginning to strain private credit markets.
 

@@ -31,7 +31,7 @@ Average duration: ~100 years. The US dollar crossed its centenary mark, entering
 
 Every prior major reserve currency operated with *some* commodity backing at some level. The critical break:
 
-- **Bretton-Woods (post-WW2):** Gold-convertibility standard for governments (\$35/oz). Countries could exchange dollars for gold; individuals could not.
+- **Bretton-Woods (post-WW2):** Gold-convertibility standard for governments (&#36;35/oz). Countries could exchange dollars for gold; individuals could not.
 - **Nixon Shock (August 1971):** The gold window closed. The US dollar became a pure fiat currency — **backed only by the economic importance of the US and trust in its institutions.**
 - Since then: the US dollar is the first global reserve currency to operate in a **fully fiat, non-commodity-backed system for multiple decades.** This is historically unprecedented.
 
@@ -45,10 +45,10 @@ Compound annual growth rates from Q4 1971 to Q1 2025:
 
 | Metric | Q4 1971 | Q1 2025 | CAGR |
 |---|---|---|---|
-| US Federal Debt | \$424B | \$35,465B | **8.7%** |
-| Gold | \$35/oz | \$2,820/oz | **8.5%** |
+| US Federal Debt | &#36;424B | &#36;35,465B | **8.7%** |
+| Gold | &#36;35/oz | &#36;2,820/oz | **8.5%** |
 | S&P 500 (price only) | 85 | 5,882 | **8.2%** |
-| US Money Supply M2 | \$698B | \$21,561B | **6.6%** |
+| US Money Supply M2 | &#36;698B | &#36;21,561B | **6.6%** |
 
 Key insight: **Federal debt has grown faster than any other asset class since Nixon closed the gold window.** Gold has almost perfectly tracked federal debt accumulation as a store of value.
 

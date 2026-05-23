@@ -17,7 +17,7 @@ China's automotive journey: first "Liberation" truck in 1956 → Deng Xiaoping's
 
 The electric pivot was policy-driven: urban pollution and congestion led Beijing to mandate EVs. By 2024, China held **~70% of global EV new registrations**. China overtook Japan as the world's leading passenger vehicle exporter.
 
-Government support by the numbers (2009-2018 cumulative): \$60.7B in subsidies across rebates, sales tax exemptions, infrastructure subsidies, R&D, and government procurement. Subsidy per vehicle in 2019: ~¥13,860.
+Government support by the numbers (2009-2018 cumulative): &#36;60.7B in subsidies across rebates, sales tax exemptions, infrastructure subsidies, R&D, and government procurement. Subsidy per vehicle in 2019: ~¥13,860.
 
 ---
 
@@ -39,8 +39,8 @@ BYD's competitive advantage: managing the entire production chain in-house — r
 ## Tesla's China Advantage (Illustrating the Subsidy System)
 
 Tesla built its Shanghai gigafactory in **one year** (vs. ~two years for Berlin, delayed by environmental concerns). Received:
-- \$521M in loans from Chinese state banks at favourable rates
-- \$82M in grant funding
+- &#36;521M in loans from Chinese state banks at favourable rates
+- &#36;82M in grant funding
 - 15% corporate income tax rate (2019-2023) vs. standard 25%
 
 ---

@@ -7,7 +7,7 @@
 
 ## Summary
 
-GQG's October 2025 analysis used Alibaba as a case study in how narrative-driven markets can sustain large valuation premiums despite deteriorating fundamentals. With shares up 70%+ YTD on AI excitement, Alibaba's underlying business showed slowing e-commerce earnings, intensifying competition, negative free cash flow, and a \$53B AI spending plan into a market generating only \$1.5B in annual AI application revenue — the same capital misallocation pattern GQG identified more broadly in the [[AI Bubble 2025–2026]].
+GQG's October 2025 analysis used Alibaba as a case study in how narrative-driven markets can sustain large valuation premiums despite deteriorating fundamentals. With shares up 70%+ YTD on AI excitement, Alibaba's underlying business showed slowing e-commerce earnings, intensifying competition, negative free cash flow, and a &#36;53B AI spending plan into a market generating only &#36;1.5B in annual AI application revenue — the same capital misallocation pattern GQG identified more broadly in the [[AI Bubble 2025–2026]].
 
 ---
 
@@ -25,7 +25,7 @@ GQG's view: the rally was built on "speculative optimism" disconnected from fina
 ## Fundamental Deterioration
 
 **Revenue (Q1 FY2026, ending June 2025):**
-- Total revenue: CNY247.7B (\$34.8B) — up only **2% YoY**, missing estimates of CNY252.9B
+- Total revenue: CNY247.7B (&#36;34.8B) — up only **2% YoY**, missing estimates of CNY252.9B
 - Growth driven by Alibaba Cloud (+26%) — but Cloud is only ~13% of revenue
 - "All Others" segment (Cainiao logistics, Amap navigation, ~24% of revenue): **-28% YoY**
 - Core China e-commerce (Taobao/Tmall, ~57% of revenue): up 10% in revenue, but **adjusted EBIT -21% YoY** due to heavy instant-commerce investment
@@ -46,7 +46,7 @@ GQG's view: the rally was built on "speculative optimism" disconnected from fina
 Alibaba is fighting a multi-front war:
 - **PDD (Pinduoduo)**: low-price e-commerce challenger
 - **Douyin (TikTok China)**: social commerce
-- **JD.com + Meituan**: now entering instant commerce, forcing Alibaba to commit CNY50B (~\$7B) in subsidies over 12 months just to defend market share
+- **JD.com + Meituan**: now entering instant commerce, forcing Alibaba to commit CNY50B (~&#36;7B) in subsidies over 12 months just to defend market share
 - China's regulator (SAMR) simultaneously demanding platforms resist "vicious subsidies" — putting Alibaba in an impossible bind: subsidise to compete or cede ground
 
 Jack Ma re-emerged in 2025 from years of post-regulatory-crackdown seclusion, now reportedly shaping AI strategy — a positive optics move, but raising questions about governance continuity.
@@ -55,9 +55,9 @@ Jack Ma re-emerged in 2025 from years of post-regulatory-crackdown seclusion, no
 
 ## The AI Spending Trap
 
-Alibaba committed **CNY380B (\$53B) over 3 years** on AI and cloud infrastructure, with capex surging **220% YoY** to CNY39B in a single quarter.
+Alibaba committed **CNY380B (&#36;53B) over 3 years** on AI and cloud infrastructure, with capex surging **220% YoY** to CNY39B in a single quarter.
 
-The problem: China's **entire AI application annual recurring revenue = ~\$1.5B** (Goldman Sachs, Aug 2025).
+The problem: China's **entire AI application annual recurring revenue = ~&#36;1.5B** (Goldman Sachs, Aug 2025).
 
 GQG's question: *"How long will these internet giants continue pouring billions into acquiring GPUs and building infrastructure"* when the revenue base for AI applications is a fraction of the investment?
 

@@ -21,7 +21,7 @@ By April 2026, AI data center expansion had triggered a widespread, bipartisan c
 
 **The backlash is bipartisan:** over 65% of affected projects are in Republican-leaning states (per 451 Research). This is not partisan environmentalism — it is a cost-of-living revolt.
 
-**Largest single defeat:** Officials in DeForest, Wisconsin, rejected permits for a **\$12B, 1GW mega-campus** proposed by Blackstone's QTS Data Centers — early 2026's most prominent data center project cancellation.
+**Largest single defeat:** Officials in DeForest, Wisconsin, rejected permits for a **&#36;12B, 1GW mega-campus** proposed by Blackstone's QTS Data Centers — early 2026's most prominent data center project cancellation.
 
 ---
 
@@ -42,10 +42,10 @@ Data center electricity consumption as a share of total US usage:
 
 PJM (Pennsylvania-New Jersey-Maryland Interconnection, covering 13 states and DC) — the largest RTO:
 - Severe capacity shortfall as coal plant retirements outpace new generation approvals
-- Capacity auction clearing prices: **\$30/MW-day (2024–2025) → \$329/MW-day (2026–2027 delivery)**
-- PJM capped the most recent auction at \$325/MW-day — but the cap limits incentives for new supply
+- Capacity auction clearing prices: **&#36;30/MW-day (2024–2025) → &#36;329/MW-day (2026–2027 delivery)**
+- PJM capped the most recent auction at &#36;325/MW-day — but the cap limits incentives for new supply
 - Household bills up **20%** in some states within PJM's region
-- PJM's data center demand will cost households an extra **\$23.1B** in higher electricity costs
+- PJM's data center demand will cost households an extra **&#36;23.1B** in higher electricity costs
 
 ---
 
@@ -53,7 +53,7 @@ PJM (Pennsylvania-New Jersey-Maryland Interconnection, covering 13 states and DC
 
 The Persian Gulf conflict (see [[Dire Straits — Energy Shock and Geopolitical Risk 2026]]) has created a structural cost shock for data centers:
 
-- US diesel prices surged **~33%** since late February 2026 (climbing above \$5/gallon)
+- US diesel prices surged **~33%** since late February 2026 (climbing above &#36;5/gallon)
 - Global diesel benchmarks spiked even higher — severe shortages of refined distillates
 - **Fuel accounts for 70–90% of diesel generation costs** — cost shock flows almost directly to opex
 - Global distillate inventories: **15-year lows**
@@ -90,7 +90,7 @@ GQG frames this as optionality for their position: even if the AI demand thesis 
 
 ## ⚠️ Stale-Claim Alert — Energy price data
 
-The diesel price data (\$5+/gallon, 33% surge) reflects conditions as of April 2026 — driven specifically by the Strait of Hormuz conflict. If the geopolitical situation resolves, diesel costs may normalize. This is not a permanent structural claim — it is a 2026 cyclical amplifier on top of a structural permitting/opposition trend. Monitor via [[Dire Straits — Energy Shock and Geopolitical Risk 2026]].
+The diesel price data (&#36;5+/gallon, 33% surge) reflects conditions as of April 2026 — driven specifically by the Strait of Hormuz conflict. If the geopolitical situation resolves, diesel costs may normalize. This is not a permanent structural claim — it is a 2026 cyclical amplifier on top of a structural permitting/opposition trend. Monitor via [[Dire Straits — Energy Shock and Geopolitical Risk 2026]].
 
 ---
 

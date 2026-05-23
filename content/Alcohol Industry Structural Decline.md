@@ -27,8 +27,8 @@ Alcohol sales surged in 2021-2022 (lockdowns + consumer spending shift + price i
 ### Force 2: Aggressive Over-Pricing Created Structural Trade-Down
 
 Distillers used price/mix to sustain revenues during volume declines. This backfired:
-- Example: Casamigos Blanco (~\$50 in New York) vs. Espolon Blanco (~\$25) — both 100% agave, broadly similar quality
-- Consumers who trade down may never return to the \$50 bottle
+- Example: Casamigos Blanco (~&#36;50 in New York) vs. Espolon Blanco (~&#36;25) — both 100% agave, broadly similar quality
+- Consumers who trade down may never return to the &#36;50 bottle
 - Tequila "premiumization" is reversing; sales now driven by lower price points
 
 ### Force 3: Concentrated Consumption Risk ("Right Tail Risk")
@@ -61,7 +61,7 @@ GQG drew explicit parallel to tobacco stocks:
 ## Beer vs Spirits
 
 - US beer shipments in 2023 hit their lowest level since 1999
-- Spirits had gained 13 percentage points of market share by volume since 2000 (each point worth ~\$890M in supplier revenue)
+- Spirits had gained 13 percentage points of market share by volume since 2000 (each point worth ~&#36;890M in supplier revenue)
 - But that share gain engine is now stalling as premiumization reverses
 
 ---
