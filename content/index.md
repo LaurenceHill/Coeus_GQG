@@ -8,44 +8,44 @@
 
 | # | Title | Type | Date |
 |---|-------|------|------|
-| 1 | 2022 Capital Gains Tax-Alanche Risk | GQG Research | Nov 2022 |
-| 2 | 5 Key Lessons for Navigating a Market Crisis | GQG Research | Oct 2022 |
-| 3 | A Change of Pace | CIO Perspectives | Apr 2024 |
-| 4 | A Spirited Debate | GQG Research | May 2024 |
-| 5 | Against the Grain | CIO Perspectives | Jan 2026 |
-| 6 | Awakening the Sleeping Giant | GQG Research | Nov 2023 |
-| 7 | Beyond the Rally | GQG Research | Mar 2025 |
-| 8 | Carbon Capture and Sequestration | GQG Research | Jun 2023 |
-| 9 | Charging Ahead | GQG Research | Sep 2024 |
-| 10 | China's Electric Dream | GQG Research | Apr 2025 |
-| 11 | Circuit Breaker | GQG Research | Sep 2024 |
-| 12 | Clouded Optimism in China's Markets | GQG Research | Oct 2025 |
-| 13 | Context is Key | CIO Perspectives | Jul 2024 |
-| 14 | Critical Dependence on Rare-Earth Minerals | GQG Research | Nov 2025 |
-| 15 | Decoding the Impending AI Boom | GQG Research | Jul 2024 |
-| 16 | Déjà Vu All Over Again | CIO Perspectives | Jan 2025 |
-| 17 | Dire Straits | CIO Perspectives | Apr 2026 |
-| 18 | Dotcom on Steroids | GQG Research | Sep 2025 |
-| 19 | Dotcom on Steroids: Part II | GQG Research | Nov 2025 |
-| 20 | Dotcom on Steroids: Part III | GQG Research | Dec 2025 |
-| 21 | Dotcom on Steroids: Part IV | GQG Research | Mar 2026 |
-| 22 | Dotcom on Steroids: Part V | GQG Research | Apr 2026 |
+| 1 | Dire Straits | CIO Perspectives | Apr 2026 |
+| 2 | Dotcom on Steroids: Part V | GQG Research | Apr 2026 |
+| 3 | Dotcom on Steroids: Part IV | GQG Research | Mar 2026 |
+| 4 | Not Much Alpha Left in This Bet | GQG Research | Mar 2026 |
+| 5 | Is Defensive the New Offensive? | GQG Research | Feb 2026 |
+| 6 | Against the Grain | CIO Perspectives | Jan 2026 |
+| 7 | Dotcom on Steroids: Part III | GQG Research | Dec 2025 |
+| 8 | Critical Dependence on Rare-Earth Minerals | GQG Research | Nov 2025 |
+| 9 | Dotcom on Steroids: Part II | GQG Research | Nov 2025 |
+| 10 | Clouded Optimism in China's Markets | GQG Research | Oct 2025 |
+| 11 | No One Is an Atheist In a Foxhole…or at 20x Price to Sales | CIO Perspectives | Oct 2025 |
+| 12 | Dotcom on Steroids | GQG Research | Sep 2025 |
+| 13 | Playing with Fire | GQG Research | Aug 2025 |
+| 14 | Variant Perception | CIO Perspectives | Jul 2025 |
+| 15 | China's Electric Dream | GQG Research | Apr 2025 |
+| 16 | Moving Monetary Tectonics | GQG Research | Apr 2025 |
+| 17 | Beyond the Rally | GQG Research | Mar 2025 |
+| 18 | Déjà Vu All Over Again | CIO Perspectives | Jan 2025 |
+| 19 | Navigating the Herd Mentality in Indian Markets | GQG Research | Nov 2024 |
+| 20 | Falling Up | CIO Perspectives | Oct 2024 |
+| 21 | Charging Ahead | GQG Research | Sep 2024 |
+| 22 | Circuit Breaker | GQG Research | Sep 2024 |
 | 23 | Energizing America | GQG Research | Sep 2024 |
-| 24 | Falling Up | CIO Perspectives | Oct 2024 |
-| 25 | Is Defensive the New Offensive? | GQG Research | Feb 2026 |
-| 26 | Is Modi India's Most Effective Post-Independence Leader? | GQG Research | Jun 2023 |
-| 27 | Is Software the New Shale? | GQG Research | Dec 2022 |
-| 28 | Moving Monetary Tectonics | GQG Research | Apr 2025 |
-| 29 | Navigating the Herd Mentality in Indian Markets | GQG Research | Nov 2024 |
-| 30 | Net Zero by 2050 | GQG Research | Feb 2023 |
-| 31 | No One Is an Atheist In a Foxhole…or at 20x Price to Sales | CIO Perspectives | Oct 2025 |
-| 32 | Not Much Alpha Left in This Bet | GQG Research | Mar 2026 |
-| 33 | Playing with Fire | GQG Research | Aug 2025 |
-| 34 | Quality-First, Dividend Income Approach to Addressing Impacts of Inflation | GQG Research | Sep 2022 |
-| 35 | Spheres of Influence | GQG Research | May 2024 |
-| 36 | The Chinese Government's Stranglehold on Private Enterprises | GQG Research | Apr 2023 |
-| 37 | Variant Perception | CIO Perspectives | Jul 2025 |
-| 38 | When Developed Markets Become Emerging Markets | GQG Research | Feb 2024 |
+| 24 | Context is Key | CIO Perspectives | Jul 2024 |
+| 25 | Decoding the Impending AI Boom | GQG Research | Jul 2024 |
+| 26 | A Spirited Debate | GQG Research | May 2024 |
+| 27 | Spheres of Influence | GQG Research | May 2024 |
+| 28 | A Change of Pace | CIO Perspectives | Apr 2024 |
+| 29 | When Developed Markets Become Emerging Markets | GQG Research | Feb 2024 |
+| 30 | Awakening the Sleeping Giant | GQG Research | Nov 2023 |
+| 31 | Carbon Capture and Sequestration | GQG Research | Jun 2023 |
+| 32 | Is Modi India's Most Effective Post-Independence Leader? | GQG Research | Jun 2023 |
+| 33 | The Chinese Government's Stranglehold on Private Enterprises | GQG Research | Apr 2023 |
+| 34 | Net Zero by 2050 | GQG Research | Feb 2023 |
+| 35 | Is Software the New Shale? | GQG Research | Dec 2022 |
+| 36 | 2022 Capital Gains Tax-Alanche Risk | GQG Research | Nov 2022 |
+| 37 | 5 Key Lessons for Navigating a Market Crisis | GQG Research | Oct 2022 |
+| 38 | Quality-First, Dividend Income Approach to Addressing Impacts of Inflation | GQG Research | Sep 2022 |
 
 ---
 
