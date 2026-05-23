@@ -1,6 +1,6 @@
 # Coeus Wiki — GQG Partners Knowledge Base
 
-**Status:** ✅ ALL 38 PDFs COMPLETE. Final audit passed — 47 pages, 0 orphans, 0 missing links. Wiki folder renamed from `wiki/` to `content/`.
+**Status:** ✅ ALL 38 PDFs COMPLETE. Final audit passed — 47 pages.
 
 ---
 
