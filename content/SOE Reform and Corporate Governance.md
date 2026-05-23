@@ -24,7 +24,7 @@ State-owned enterprises (SOEs) are a recurring theme across GQG's EM analysis. P
 
 After the Car Wash Scandal (centred on Petrobras), Brazil enacted genuine SOE reform:
 - **2016 law**: Protected SOE minority shareholders from political interference
-- **Petrobras case study**: Near-bankrupt under Dilma's mismanagement → hired professional executives, cleaned balance sheet, divested non-core assets, improved governance → made as much as Chevron (3x the market cap) by 2023; paid ~$60B in dividends since 2021
+- **Petrobras case study**: Near-bankrupt under Dilma's mismanagement → hired professional executives, cleaned balance sheet, divested non-core assets, improved governance → made as much as Chevron (3x the market cap) by 2023; paid ~$$60B in dividends since 2021
 - **Privatisations**: Dozens of SOEs sold, including Eletrobras (largest LatAm power utility) and Vale (world's largest iron ore miner — privatised 1997)
 
 See: [[Brazil — Emerging Market Opportunity]]

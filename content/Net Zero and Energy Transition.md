@@ -23,7 +23,7 @@ The energy transition is itself energy-intensive. Electrification of transport a
 Government mandates and subsidies can create overcapacity and boom-bust dynamics. China's EV sector shows how aggressive state support creates structural distortions ([[China EV Industry — Overcapacity and Trade Tensions]]).
 
 **IRA Policy Tailwinds (US):**
-The Inflation Reduction Act dramatically improved the economics of CCS ($180/MT for DAC), renewables, and clean energy infrastructure. Under the Trump administration (from Jan 2025), some of these incentives face policy uncertainty — a potential stale claim in the Carbon Capture paper which was written under Biden-era assumptions.
+The Inflation Reduction Act dramatically improved the economics of CCS ($$180/MT for DAC), renewables, and clean energy infrastructure. Under the Trump administration (from Jan 2025), some of these incentives face policy uncertainty — a potential stale claim in the Carbon Capture paper which was written under Biden-era assumptions.
 
 ---
 
@@ -40,7 +40,7 @@ GQG's most direct engagement with the Net Zero debate argues the target is **inc
 - US carbon footprint: **16 tons/person/year** — one of the world's highest
 - EU: 6.8 tons/person/year; Global average: ~4 tons
 - Required by 2050: **below 2 tons/person/year** globally
-- IRA commitment: $370B toward 40% decarbonization by 2030 — but focused mainly on oil/energy
+- IRA commitment: $$370B toward 40% decarbonization by 2030 — but focused mainly on oil/energy
 
 ### The Ignored Emissions Sources
 
@@ -64,7 +64,7 @@ An almost entirely ignored emissions category:
 **4. General Consumption**
 - Americans: 4% of global population, **12% of global annual waste** (4.9 lbs/person/day)
 - Clothing, household goods, personal products all carry embedded emissions
-- Plant-based food market projected to reach **$74.2B by 2027** — but scale relative to global meat consumption remains small
+- Plant-based food market projected to reach **$$74.2B by 2027** — but scale relative to global meat consumption remains small
 
 ### The Political Constraint
 

@@ -25,7 +25,7 @@ China controls >90% of global rare-earth refining and magnet production — not 
 
 **Demand forecast:** +60% by 2040 (IEA). Clean energy and EVs are the growth engines.
 
-**Market size:** Annual sales <$4B — tiny market, outsized strategic importance.
+**Market size:** Annual sales <$$4B — tiny market, outsized strategic importance.
 
 ---
 

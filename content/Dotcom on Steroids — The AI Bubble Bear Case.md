@@ -51,7 +51,7 @@ IBM near the dotcom peak: *"The [internet] revolution has arrived. With stunning
 
 See dedicated page: [[OpenAI — Business Model Analysis]]
 
-Key findings: $20B run-rate revenue vs. $300B+ valuation; massive FCF outflows; circular financing with big tech; commoditisation from open-source; AGI narrative as the prop. If capital markets doubt AGI is attainable, funding collapses.
+Key findings: $$20B run-rate revenue vs. $$300B+ valuation; massive FCF outflows; circular financing with big tech; commoditisation from open-source; AGI narrative as the prop. If capital markets doubt AGI is attainable, funding collapses.
 
 ---
 
@@ -59,7 +59,7 @@ Key findings: $20B run-rate revenue vs. $300B+ valuation; massive FCF outflows; 
 
 See dedicated page: [[Hyperscaler CapEx Circular Accounting]]
 
-Key finding: GQG estimates ~$540B in AI-related spending (hyperscalers + VC) in 2025 contributed **~34% of the S&P 500's ~$586B operating income growth** through a cascading revenue recognition effect. When CapEx growth slows, the reversal will be severe. Semiconductors now ~15% of S&P 500 (vs. ~4% historical median) — unprecedented index cyclicality.
+Key finding: GQG estimates ~$$540B in AI-related spending (hyperscalers + VC) in 2025 contributed **~34% of the S&P 500's ~$$586B operating income growth** through a cascading revenue recognition effect. When CapEx growth slows, the reversal will be severe. Semiconductors now ~15% of S&P 500 (vs. ~4% historical median) — unprecedented index cyclicality.
 
 ---
 
@@ -67,7 +67,7 @@ Key finding: GQG estimates ~$540B in AI-related spending (hyperscalers + VC) in 
 
 See dedicated page: [[AI Data Center Debt Bubble]]
 
-Key findings: Data center debt issuance surged to $183B in 2025 (from $92B); Morgan Stanley projects a $1.5T financing gap through 2028. The real fragility is in **neoclouds** — smaller builders responsible for 64% of forthcoming data center supply, now holding $32B+ in debt with little credit history. **CoreWeave** is the poster child: $21.4B in debt at 10%+ rates against $5.1B in 2025 revenue, nearly all consumed by debt service. GPU-collateralized loans at 15% interest (DDTL 1.0 from Blackstone/Magnetar). GQG's thesis: when the cycle turns, fractures will appear first in smaller developers, not hyperscalers.
+Key findings: Data center debt issuance surged to $$183B in 2025 (from $$92B); Morgan Stanley projects a $$1.5T financing gap through 2028. The real fragility is in **neoclouds** — smaller builders responsible for 64% of forthcoming data center supply, now holding $$32B+ in debt with little credit history. **CoreWeave** is the poster child: $$21.4B in debt at 10%+ rates against $$5.1B in 2025 revenue, nearly all consumed by debt service. GPU-collateralized loans at 15% interest (DDTL 1.0 from Blackstone/Magnetar). GQG's thesis: when the cycle turns, fractures will appear first in smaller developers, not hyperscalers.
 
 ---
 
@@ -75,7 +75,7 @@ Key findings: Data center debt issuance surged to $183B in 2025 (from $92B); Mor
 
 See dedicated page: [[Data Center Social License Risk]]
 
-Key findings: 78 proposed data centers faced major roadblocks between Jan 2025 and Feb 2026; 40%+ were withdrawn. Bipartisan opposition (65%+ in Republican-leaning states). Data centers' share of US electricity is heading from 6% to 12% by 2028, driving PJM capacity auction prices from $30/MW-day to $329/MW-day. Diesel costs surged 33% since late February 2026 (Persian Gulf conflict). GQG frames the loss of "social license to operate" as an underappreciated crack in the bubble.
+Key findings: 78 proposed data centers faced major roadblocks between Jan 2025 and Feb 2026; 40%+ were withdrawn. Bipartisan opposition (65%+ in Republican-leaning states). Data centers' share of US electricity is heading from 6% to 12% by 2028, driving PJM capacity auction prices from $$30/MW-day to $$329/MW-day. Diesel costs surged 33% since late February 2026 (Persian Gulf conflict). GQG frames the loss of "social license to operate" as an underappreciated crack in the bubble.
 
 ---
 

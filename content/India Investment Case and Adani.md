@@ -35,7 +35,7 @@ Modi won in 2014 on the "Gujarat model of development" — that state had priori
 | Air India privatisation | 2022 | Sold to Tata Group; Tata placed India's largest aircraft order one year later |
 | National Monetization Pipeline | Ongoing | Monetises state assets; funds infrastructure investment |
 
-GQG's assessment: despite having the world's highest approval ratings by far, Modi's economic transformation is **underappreciated by global markets and mainstream media.** India is the 5th largest stock market ($3.5T) yet represents less than 2% of MSCI ACWI and less than 15% of MSCI EM. GQG attributes negative media coverage partly to the "traditionally champagne-socialist intelligentsia" that lost influence in Delhi post-2014 and airs grievances to foreign correspondents.
+GQG's assessment: despite having the world's highest approval ratings by far, Modi's economic transformation is **underappreciated by global markets and mainstream media.** India is the 5th largest stock market ($$3.5T) yet represents less than 2% of MSCI ACWI and less than 15% of MSCI EM. GQG attributes negative media coverage partly to the "traditionally champagne-socialist intelligentsia" that lost influence in Delhi post-2014 and airs grievances to foreign correspondents.
 
 ---
 
@@ -107,7 +107,7 @@ Historical data (2005–2024, monthly net foreign investment bucketed into quint
 
 **October 2024 data point:** Among India's largest monthly net foreign outflows ever recorded — which GQG framed as a **contrarian buy signal**.
 
-**2022 precedent:** Record foreign outflows of $20B+ in secondary markets in 2022 preceded strong 12-month returns.
+**2022 precedent:** Record foreign outflows of $$20B+ in secondary markets in 2022 preceded strong 12-month returns.
 
 GQG's logic: as fellow foreign investors, they view their cohort's selling "as a contrarian signal to buy." The herd mentality of foreign institutionals consistently overreacts to short-term sentiment shifts.
 

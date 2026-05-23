@@ -42,7 +42,7 @@ Post-Russia/Ukraine, the global geopolitical order is accelerating a shift towar
 
 - NATO member; intermediary in Russia-Ukraine conflict; controls Black Sea access (both blocking Russia's fleet expansion and securing Ukrainian grain exports)
 - Simultaneous economic pragmatism: sanctions on Russia (per NATO), but also the **third-largest buyer of Russian crude** (behind China and India) — effectively a critical hub for Russian oil/gas exports to Europe and Asia
-- $1T economy; real GDP growth outpacing the Euro Area dramatically:
+- $$1T economy; real GDP growth outpacing the Euro Area dramatically:
   - Turkey: cumulative real GDP growth of ~150% from 2009 through 2028E
   - Euro Area: ~30% over the same period
 - IMF-validated trajectory

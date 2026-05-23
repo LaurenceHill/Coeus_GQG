@@ -34,7 +34,7 @@ GQG identified three factors that make AI's trajectory more durable than prior t
 
 2. **Computing power**: Moore's Law finally caught up with AI's demands. Transistor density enables the parallel processing that large language models require.
 
-3. **Capital**: Unlike past AI booms with cash-constrained startups, today's AI leaders (Google, Microsoft, Amazon, Meta) have massive cash-flowing businesses funding capex at unprecedented scale. Combined, the largest six cloud companies spent **$160B on capex in 2023** (~0.6% of US GDP). Jensen Huang projected global spending on datacenter infrastructure could reach **$2 trillion** within 4–5 years.
+3. **Capital**: Unlike past AI booms with cash-constrained startups, today's AI leaders (Google, Microsoft, Amazon, Meta) have massive cash-flowing businesses funding capex at unprecedented scale. Combined, the largest six cloud companies spent **$$160B on capex in 2023** (~0.6% of US GDP). Jensen Huang projected global spending on datacenter infrastructure could reach **$$2 trillion** within 4–5 years.
 
 **Unanimous support:** AI is rare among emerging technologies in having cross-industry, cross-competitor consensus. Even normally fierce rivals formed alliances (Partnership on AI). Contrasted with the Metaverse — which faced divided responses — AI has near-universal institutional endorsement.
 

@@ -16,7 +16,7 @@ While [[US Power Demand Surge]] documents *why* electricity demand is surging, C
 
 - Most of the existing US grid is near or past its useful life — requiring not just expansion but full replacement
 - Investment needed: **5–10x historical annual levels**
-- US annual transmission and distribution spend expected to rise from $78B to $98B by 2050
+- US annual transmission and distribution spend expected to rise from $$78B to $$98B by 2050
 - ~70% of incremental spend through 2050 is at the **distribution** (local) level, not high-voltage transmission
 - The US needs **47,300 GW-miles of new transmission by 2035** — a 57% increase — just to meet projected demand
 - Average construction time for new facilities: **3 years**; major equipment lead times now **months long**
