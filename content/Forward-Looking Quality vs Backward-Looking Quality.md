@@ -1,7 +1,6 @@
 # Forward-Looking Quality vs Backward-Looking Quality
 
 **Source:** Dotcom on Steroids | GQG Research (Sep 2025)
-**Tags:** #investment-framework #quality #GQG #mental-model #tech #forward-looking
 
 ---
 

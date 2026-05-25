@@ -1,7 +1,6 @@
 # Variant Perception — Q2 2025 CIO Letter
 
 **Source:** Variant Perception | CIO Perspectives (Jul 2025)
-**Tags:** #CIO-letter #valuation #TINA #price-to-sales #bubble #defensives #compounding
 
 ---
 

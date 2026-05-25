@@ -1,7 +1,6 @@
 # US Power Demand Surge
 
 **Source:** Charging Ahead | GQG Research (Sep 2024)
-**Tags:** #power #utilities #AI #data-centers #EVs #grid #energy-transition
 
 ---
 

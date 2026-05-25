@@ -1,7 +1,6 @@
 # Peak Earnings, Peak Multiples, Peak Expectations
 
 **Source:** A Change of Pace | CIO Perspectives (Apr 2024)
-**Tags:** #valuation #bubble #2021 #tech #mental-model
 
 ---
 

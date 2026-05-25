@@ -1,7 +1,6 @@
 # Dire Straits — Energy Shock and Geopolitical Risk 2026
 
 **Source:** Dire Straits | CIO Perspectives (Apr 2026)
-**Tags:** #energy #geopolitics #Hormuz #2026 #sector-rotation #LNG #oil #2022-parallel
 
 ---
 

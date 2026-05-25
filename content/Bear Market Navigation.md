@@ -1,7 +1,6 @@
 # Bear Market Navigation
 
 **Source:** 5 Key Lessons for Navigating a Market Crisis | GQG Partners (Oct 2022)
-**Tags:** #bear-market #risk-management #portfolio-construction
 
 ---
 

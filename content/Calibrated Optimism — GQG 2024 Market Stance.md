@@ -1,7 +1,6 @@
 # Calibrated Optimism — GQG's 2024 Market Stance
 
 **Source:** Context is Key | CIO Perspectives (Jul 2024)
-**Tags:** #GQG #market-stance #2024 #calibrated-optimism #portfolio #india #japan #GLP-1
 
 ---
 

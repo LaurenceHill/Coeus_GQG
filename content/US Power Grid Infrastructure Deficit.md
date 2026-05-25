@@ -2,7 +2,6 @@
 
 **Source:** Circuit Breaker | GQG Research (Sep 2024)
 **Companion paper:** [[US Power Demand Surge]] (Charging Ahead, Sep 2024 — same date, demand side)
-**Tags:** #power #grid #infrastructure #permitting #labor #transformers #bottleneck
 
 ---
 

@@ -1,7 +1,6 @@
 # Net Zero and Energy Transition
 
 **Sources:** Net Zero by 2050 | GQG Research (Feb 2023); Carbon Capture and Sequestration (Jun 2023); US Power Demand Surge (Sep 2024); China EV Industry — Overcapacity and Trade Tensions (Apr 2025)
-**Tags:** #net-zero #energy-transition #climate #IRA #Paris-Agreement #agriculture #consumption
 
 ---
 

@@ -1,7 +1,6 @@
 # Moving Monetary Tectonics — Dollar Reserve Currency Risk
 
 **Source:** Moving Monetary Tectonics | GQG Research (Apr 2025)
-**Tags:** #monetary-policy #dollar #gold #bitcoin #reserve-currency #fiat #debt #macro
 
 ---
 

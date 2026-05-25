@@ -1,7 +1,6 @@
 # SOE Reform and Corporate Governance
 
 **Sources:** Awakening the Sleeping Giant (Nov 2023); Beyond the Rally (Mar 2025); China's Electric Dream (Apr 2025); The Chinese Government's Stranglehold on Private Enterprises (Apr 2023)
-**Tags:** #SOE #governance #corporate #reform #brazil #china #emerging-markets
 
 ---
 

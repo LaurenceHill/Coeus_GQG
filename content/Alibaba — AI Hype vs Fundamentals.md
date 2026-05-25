@@ -1,7 +1,6 @@
 # Alibaba — AI Hype vs Fundamentals
 
 **Source:** Clouded Optimism in China's Markets | GQG Research (Oct 2025)
-**Tags:** #alibaba #china #AI #ecommerce #valuation #bubble #fundamentals
 
 ---
 

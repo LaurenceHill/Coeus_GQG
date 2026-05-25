@@ -1,7 +1,6 @@
 # GQG Investment Philosophy
 
 **Sources:** A Change of Pace (CIO, Apr 2024); Against the Grain (CIO, Jan 2026); 2022 Capital Gains Tax-Alanche Risk (Nov 2022)
-**Tags:** #philosophy #quality-growth #process #rajiv-jain
 
 ---
 

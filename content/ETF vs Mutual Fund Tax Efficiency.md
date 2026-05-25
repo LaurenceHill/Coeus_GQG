@@ -1,7 +1,6 @@
 # ETF vs Mutual Fund Tax Efficiency
 
 **Source:** 2022 Capital Gains Tax-Alanche Risk | GQG Partners (Nov 2022)
-**Tags:** #tax #ETF #mutual-funds #structure
 
 ---
 

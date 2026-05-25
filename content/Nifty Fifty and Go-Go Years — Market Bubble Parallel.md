@@ -1,7 +1,6 @@
 # Nifty Fifty and Go-Go Years — Market Bubble Parallel
 
 **Sources:** Playing with Fire | GQG Research (Aug 2025); No One Is an Atheist In a Foxhole…or at 20x Price to Sales | CIO Perspectives (Oct 2025)
-**Tags:** #bubble #nifty-fifty #valuation #Buffett #historical-parallel #concentration #go-go-years
 
 ---
 

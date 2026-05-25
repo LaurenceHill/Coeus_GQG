@@ -1,7 +1,6 @@
 # OpenAI — Business Model Analysis
 
 **Source:** Dotcom on Steroids: Part II | GQG Research (Nov 2025)
-**Tags:** #OpenAI #AI #bubble #valuation #AGI #commoditisation #private-markets
 
 ---
 

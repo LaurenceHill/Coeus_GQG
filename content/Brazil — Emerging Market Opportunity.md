@@ -1,7 +1,6 @@
 # Brazil — Emerging Market Opportunity
 
 **Source:** Awakening the Sleeping Giant | GQG Research (Nov 2023)
-**Tags:** #brazil #emerging-markets #reform #Lula #macro #SOE
 
 ---
 

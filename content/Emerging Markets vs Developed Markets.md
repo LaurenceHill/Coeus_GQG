@@ -1,7 +1,6 @@
 # Emerging Markets vs Developed Markets
 
 **Sources:** Awakening the Sleeping Giant (Nov 2023); Beyond the Rally (Mar 2025); A Change of Pace (Apr 2024)
-**Tags:** #emerging-markets #developed-markets #allocation #geopolitics #india #brazil #china
 
 ---
 

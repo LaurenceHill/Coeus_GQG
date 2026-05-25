@@ -1,7 +1,6 @@
 # Gulf States and Turkey — New Spheres of Influence
 
 **Source:** Spheres of Influence | GQG Research (May 2024)
-**Tags:** #UAE #Saudi-Arabia #Turkey #Gulf #emerging-markets #geopolitics #multilateralism
 
 ---
 

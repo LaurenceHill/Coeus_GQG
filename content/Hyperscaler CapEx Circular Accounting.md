@@ -1,7 +1,6 @@
 # Hyperscaler CapEx Circular Accounting
 
 **Source:** Dotcom on Steroids: Part III | GQG Research (Dec 2025)
-**Tags:** #accounting #AI #CapEx #S&P500 #earnings #semiconductors #cyclicality
 
 ---
 

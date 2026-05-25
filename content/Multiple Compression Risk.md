@@ -1,7 +1,6 @@
 # Multiple Compression Risk
 
 **Sources:** A Spirited Debate | GQG Research (May 2024); A Change of Pace | CIO Perspectives (Apr 2024)
-**Tags:** #valuation #de-rating #multiples #risk #spirits #tech
 
 ---
 

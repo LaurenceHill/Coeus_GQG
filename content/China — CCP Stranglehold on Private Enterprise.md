@@ -1,7 +1,6 @@
 # China — CCP Stranglehold on Private Enterprise
 
 **Source:** The Chinese Government's Stranglehold on Private Enterprises | GQG Research (Apr 2023)
-**Tags:** #china #CCP #private-sector #regulation #SOE #Xi-Jinping #governance #crackdown
 
 ---
 

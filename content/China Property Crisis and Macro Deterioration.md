@@ -1,7 +1,6 @@
 # China Property Crisis and Macro Deterioration
 
 **Source:** Clouded Optimism in China's Markets | GQG Research (Oct 2025)
-**Tags:** #china #property #macro #deflation #fiscal #stimulus
 
 ---
 

@@ -1,7 +1,6 @@
 # Alphabet — Google Business Model Deterioration
 
 **Source:** Not Much Alpha Left in This Bet | GQG Research (Mar 2026)
-**Tags:** #Alphabet #Google #AI #search #advertising #backward-looking-quality #CapEx
 
 ---
 

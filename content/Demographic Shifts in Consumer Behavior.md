@@ -1,7 +1,6 @@
 # Demographic Shifts in Consumer Behavior
 
 **Source:** A Spirited Debate | GQG Research (May 2024)
-**Tags:** #demographics #consumer #health #structural #alcohol #GLP-1
 
 ---
 

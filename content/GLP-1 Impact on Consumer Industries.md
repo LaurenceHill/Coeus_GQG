@@ -1,7 +1,6 @@
 # GLP-1 Impact on Consumer Industries
 
 **Source:** A Spirited Debate | GQG Research (May 2024); Against the Grain | CIO Perspectives (Jan 2026)
-**Tags:** #GLP-1 #semaglutide #consumer #obesity #structural-risk
 
 ---
 

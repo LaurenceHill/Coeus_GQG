@@ -1,7 +1,6 @@
 # Data Center Social License Risk
 
 **Source:** Dotcom on Steroids: Part V | GQG Research (Apr 2026)
-**Tags:** #AI #data-centers #social-license #regulation #energy #politics #bubble
 
 ---
 

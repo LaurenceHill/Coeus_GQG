@@ -1,7 +1,6 @@
 # Capital Gains Tax-Alanche
 
 **Source:** 2022 Capital Gains Tax-Alanche Risk | GQG Partners (Nov 2022)
-**Tags:** #tax #mutual-funds #bear-market #risk-management
 
 ---
 

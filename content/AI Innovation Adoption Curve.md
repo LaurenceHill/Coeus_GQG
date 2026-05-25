@@ -1,7 +1,6 @@
 # AI Innovation Adoption Curve
 
 **Source:** Decoding the Impending AI Boom | GQG Research (Jul 2024)
-**Tags:** #AI #adoption #innovation #semiconductors #infrastructure #NVIDIA #technology
 
 ---
 

@@ -1,7 +1,6 @@
 # European Policy Regression — When DM Becomes EM
 
 **Source:** When Developed Markets Become Emerging Markets | GQG Research (Feb 2024)
-**Tags:** #europe #emerging-markets #DM #policy-risk #energy #nationalisation #de-industrialisation #geopolitics
 
 ---
 

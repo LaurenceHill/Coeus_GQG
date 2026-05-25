@@ -1,7 +1,6 @@
 # AI Data Center Debt Bubble
 
 **Source:** Dotcom on Steroids: Part IV | GQG Research (Mar 2026)
-**Tags:** #AI #data-centers #debt #CoreWeave #neocloud #bubble #leverage
 
 ---
 

@@ -1,7 +1,6 @@
 # European Opportunity — Banking and Energy
 
 **Source:** A Change of Pace | CIO Perspectives (Apr 2024)
-**Tags:** #europe #banks #energy #emerging-from-trough #valuation
 
 ---
 

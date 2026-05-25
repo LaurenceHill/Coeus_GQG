@@ -1,7 +1,6 @@
 # Defensive Sectors — 2026 Opportunity
 
 **Sources:** Against the Grain | CIO Perspectives (Jan 2026); Is Defensive the New Offensive? | GQG Research (Feb 2026); Falling Up | CIO Perspectives (Oct 2024)
-**Tags:** #defensive #utilities #staples #insurance #valuation #opportunity #2026 #coiled-spring
 
 ---
 

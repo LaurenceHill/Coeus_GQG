@@ -1,7 +1,6 @@
 # Falling Up — Q3 2024 CIO Letter
 
 **Source:** Falling Up | CIO Perspectives (Oct 2024)
-**Tags:** #CIO-letter #Q3-2024 #China #India #GLP-1 #semiconductors #consumer-staples #utilities #relative-performance
 
 ---
 

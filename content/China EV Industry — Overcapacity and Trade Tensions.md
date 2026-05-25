@@ -1,7 +1,6 @@
 # China EV Industry — Overcapacity and Trade Tensions
 
 **Source:** China's Electric Dream | GQG Research (Apr 2025)
-**Tags:** #china #EV #overcapacity #tariffs #BYD #trade-war #subsidies
 
 ---
 

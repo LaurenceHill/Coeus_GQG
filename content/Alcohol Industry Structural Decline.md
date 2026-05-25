@@ -1,7 +1,6 @@
 # Alcohol Industry Structural Decline
 
 **Source:** A Spirited Debate | GQG Research (May 2024)
-**Tags:** #alcohol #spirits #beer #structural-change #consumer #demographics
 
 ---
 

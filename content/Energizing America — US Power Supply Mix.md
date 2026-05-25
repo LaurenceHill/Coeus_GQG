@@ -1,7 +1,6 @@
 # Energizing America — US Power Supply Mix
 
 **Source:** Energizing America | GQG Research (Sep 2024)
-**Tags:** #energy #utilities #nuclear #natural-gas #renewables #data-centers #IRA #power-grid
 
 ---
 

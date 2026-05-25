@@ -1,7 +1,6 @@
 # Dividend Investing in Inflationary Environments
 
 **Source:** Quality-First, Dividend Income Approach to Addressing Impacts of Inflation | GQG Research (Sep 2022)
-**Tags:** #dividends #inflation #income #fixed-income #duration #quality-growth
 
 ---
 

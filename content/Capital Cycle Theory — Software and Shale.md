@@ -1,7 +1,6 @@
 # Capital Cycle Theory — Software and Shale
 
 **Source:** Is Software the New Shale? | GQG Research (Dec 2022)
-**Tags:** #capital-cycle #software #SaaS #shale #valuation #GQG-philosophy #bear-case #2022
 
 ---
 

@@ -2,7 +2,6 @@
 
 **Sources:** Beyond the Rally | GQG Research (Mar 2025); The Chinese Government's Stranglehold on Private Enterprises | GQG Research (Apr 2023)
 **Cross-reference:** A Change of Pace | CIO Perspectives (Apr 2024) — EM ex-China bullish stance
-**Tags:** #china #emerging-markets #equities #geopolitics #SOE #valuation
 
 ---
 

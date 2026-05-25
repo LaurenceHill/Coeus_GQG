@@ -1,7 +1,6 @@
 # Carbon Capture and Sequestration (CCS)
 
 **Source:** Carbon Capture and Sequestration | GQG Research (Jun 2023)
-**Tags:** #CCS #energy-transition #ExxonMobil #Occidental #climate #IRA #45Q
 
 ---
 

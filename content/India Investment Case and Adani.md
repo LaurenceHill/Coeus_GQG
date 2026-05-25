@@ -1,7 +1,6 @@
 # India Investment Case and Adani
 
 **Sources:** Is Modi India's Most Effective Post-Independence Leader? | GQG Research (Jun 2023); Navigating the Herd Mentality in Indian Markets | GQG Research (Nov 2024); Context is Key | CIO Perspectives (Jul 2024); Déjà Vu All Over Again | CIO Perspectives (Jan 2025)
-**Tags:** #india #emerging-markets #Adani #infrastructure #GLP-1 #Nvidia #modi #reform #contrarian
 
 ---
 

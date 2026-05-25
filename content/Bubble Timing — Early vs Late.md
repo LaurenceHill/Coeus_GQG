@@ -1,7 +1,6 @@
 # Bubble Timing — Early vs Late
 
 **Source:** Against the Grain | CIO Perspectives (Jan 2026)
-**Tags:** #bubbles #timing #risk-management #fiduciary #mental-model
 
 ---
 

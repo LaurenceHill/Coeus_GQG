@@ -1,7 +1,6 @@
 # Rare Earth Minerals — China Dominance and Supply Chain Risk
 
 **Source:** Critical Dependence on Rare-Earth Minerals | GQG Research (Nov 2025)
-**Tags:** #rare-earths #china #geopolitics #supply-chain #national-security #minerals #EV #defense
 
 ---
 

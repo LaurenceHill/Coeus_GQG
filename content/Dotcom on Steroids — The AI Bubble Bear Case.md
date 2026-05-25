@@ -1,7 +1,6 @@
 # Dotcom on Steroids — The AI Bubble Bear Case
 
 **Sources:** Dotcom on Steroids (Sep 2025); Dotcom on Steroids: Part II (Nov 2025); Dotcom on Steroids: Part III (Dec 2025); Dotcom on Steroids: Part IV (Mar 2026); Dotcom on Steroids: Part V (Apr 2026)
-**Tags:** #AI #bubble #dotcom #tech #big-tech #forward-looking-quality #bear-case #data-centers #debt #social-license
 
 ---
 
